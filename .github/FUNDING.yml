@@ -1,5 +1,2 @@
-# These are supported funding model platforms
-
-github: [dawidolko]
-gitlab: [dawidolko]
-bitbucket: [dawidolko]
+github: dawidolko
+custom: ["https://buycoffee.to/dawidolko"]

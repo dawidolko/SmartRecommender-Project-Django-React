@@ -44,6 +44,7 @@
  */
 import "./Footer.scss";
 import { Link } from "react-router-dom";
+import SupportLinks from "../Support/SupportLinks";
 import { AiFillPhone, AiFillMail } from "react-icons/ai";
 import {
   FaFacebookF,
@@ -198,6 +199,10 @@ const Footer = () => {
               this website are for identification purposes only.
             </p>
           </div>
+        </div>
+
+        <div className="footer__support">
+          <SupportLinks />
         </div>
 
         <div className="footer__date">

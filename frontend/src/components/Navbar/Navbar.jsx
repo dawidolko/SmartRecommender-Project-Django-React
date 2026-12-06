@@ -69,6 +69,7 @@ import { FaUserCircle } from "react-icons/fa";
 import { useFavorites } from "../FavoritesContent/FavoritesContext";
 import CartPreview from "../CartContent/CartPreview";
 import SearchModal from "./SearchModal";
+import NavSupport, { NavSupportMenu } from "../Support/NavSupport";
 import axios from "axios";
 import config from "../../config/config";
 import { CartContext } from "../ShopContext/ShopContext";
@@ -317,6 +318,10 @@ const Navbar = () => {
                   </div>
                 </NavLink>
                 <CartPreview />
+              </li>
+              <li className="navbar__support">
+                <NavSupport />
+                <NavSupportMenu />
               </li>
             </ul>
             <div className="navbar__hamburger" onClick={handleClick}>
