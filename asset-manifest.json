@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.e5b032e6.css",
-    "main.js": "/static/js/main.f8676a4d.js",
+    "main.css": "/static/css/main.702fa3b9.css",
+    "main.js": "/static/js/main.8b62fb05.js",
     "static/media/tech.webp": "/static/media/tech.331694732bc8c0f62e13.webp",
     "static/media/about.webp": "/static/media/about.84e0a6f7e6d82077c6ef.webp",
     "static/media/bgc2.webp": "/static/media/bgc2.03c395216c2df25ef73a.webp",
@@ -558,14 +558,14 @@
     "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
     "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
     "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "index.html": "/index.html",
     "static/media/laptop8v6.webp": "/static/media/laptop8v6.54a528c17e503f6c2dc2.webp",
     "static/media/case1v11.webp": "/static/media/case1v11.94d50852f50c838f5b80.webp",
-    "index.html": "/index.html",
     "static/media/case8v3.webp": "/static/media/case8v3.39dafbdb4630c92795e1.webp",
     "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff"
   },
   "entrypoints": [
-    "static/css/main.e5b032e6.css",
-    "static/js/main.f8676a4d.js"
+    "static/css/main.702fa3b9.css",
+    "static/js/main.8b62fb05.js"
   ]
 }
