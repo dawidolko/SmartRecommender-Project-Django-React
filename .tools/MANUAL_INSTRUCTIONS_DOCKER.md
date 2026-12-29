@@ -117,10 +117,10 @@ Make sure you have a `.env` file with database settings:
 ```
 DB_NAME=product_recommendation
 DB_USER=postgres
-DB_PASSWORD=admin
+DB_PASSWORD=change-me
 DB_HOST=db
 DB_PORT=5432
-SECRET_KEY=django-insecure-default-key
+SECRET_KEY=change-me-to-a-long-random-value
 DEBUG=True
 ALLOWED_HOSTS=localhost,127.0.0.1
 ```

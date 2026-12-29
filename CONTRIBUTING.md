@@ -142,7 +142,7 @@ The fastest way to get started with development:
    # Create .env file with database settings
    echo "DB_NAME=product_recommendation
    DB_USER=postgres
-   DB_PASSWORD=admin
+   DB_PASSWORD=change-me
    DB_HOST=db
    DB_PORT=5432" > .env
 

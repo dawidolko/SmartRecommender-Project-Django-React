@@ -9,6 +9,8 @@ For development and production environments.
 from pathlib import Path
 import os
 import environ
+from django.core.exceptions import ImproperlyConfigured
+from django.core.management.utils import get_random_secret_key
 from datetime import timedelta
 
 env = environ.Env()
@@ -16,8 +18,17 @@ environ.Env.read_env()
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = env("SECRET_KEY", default="django-insecure-default-key")
 DEBUG = env.bool("DEBUG", default=True)
+SECRET_KEY = env("SECRET_KEY", default="")
+"""
+The key signs sessions and tokens, so this public repository carries none.
+Local work without a .env gets a random key for the run; anything that runs
+with DEBUG off must bring its own and refuses to start without it.
+"""
+if not SECRET_KEY:
+    if not DEBUG:
+        raise ImproperlyConfigured("SECRET_KEY must be set when DEBUG is off.")
+    SECRET_KEY = get_random_secret_key()
 ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=[])
 
 INSTALLED_APPS = [
