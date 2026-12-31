@@ -7,10 +7,10 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: admin
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-local-only}
       POSTGRES_DB: product_recommendation
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -31,7 +31,7 @@ services:
     ports:
       - "8000:8000"
     environment:
-      - DB_PASSWORD=admin
+      - DB_PASSWORD=${DB_PASSWORD:-local-only}
       - DB_USER=postgres
       - DB_NAME=product_recommendation
       - DB_HOST=db

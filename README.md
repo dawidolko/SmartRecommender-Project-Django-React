@@ -123,11 +123,11 @@ cd SmartRecommender-Project-Django-React
 
 ### 2. Configure Environment Variables
 
-Create a `.env` file (see `backend/.env.example` for the template):
+Copy `backend/.env.example` to `backend/.env` and `.tools/docker/.env.example` to `.tools/docker/.env`, then set your own values. Neither `.env` file is tracked, and with `DEBUG=False` the backend refuses to start without a `SECRET_KEY`:
 
 ```bash
 # Security Key
-SECRET_KEY=django-insecure-default-key
+SECRET_KEY=change-me-to-a-long-random-value
 
 # Debug Mode
 DEBUG=True
@@ -136,7 +136,7 @@ ALLOWED_HOSTS=localhost,127.0.0.1
 # Database Settings
 DB_NAME=product_recommendation
 DB_USER=postgres
-DB_PASSWORD=admin
+DB_PASSWORD=change-me
 DB_HOST=db          # use "localhost" for the manual setup
 DB_PORT=5432
 ```
